@@ -1,0 +1,13 @@
+# Build artifacts
+auditor
+auditor.exe
+*.obj
+*.o
+
+# Generated audit & benchmark reports
+report.json
+bench_*.json
+
+# Python cache
+__pycache__/
+*.pyc
